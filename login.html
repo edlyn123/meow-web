@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>LOG IN</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+   <div id="login">
+        <div id="login_content">
+            <h2>Log In</h2>
+        </div>
+        
+        <div id="form">
+            <input type="text" id="email" placeholder="Email"><br>
+            <input type="password" id="password" placeholder="Password"><br>
+            
+            <button id="submitBtn">Submit</button>
+            <p id="respond"></p>
+        </div>
+    </div>
+<script>
+     const submitBtn = document.getElementById('submitBtn');
+
+  submitBtn.addEventListener('click', function() {
+   
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('password').value;
+
+      if(email === "" || password === "") {
+          alert("Please fill in Email and Password!");
+      } else {
+          alert("Login Successful!" );
+      }
+  });
+</script>
+</body>
+</html>
+
